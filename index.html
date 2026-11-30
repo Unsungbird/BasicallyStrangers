@@ -4,25 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Basically Strangers · Leaderboards</title>
-  <meta name="theme-color" content="#0f1115">
+  <meta name="theme-color" content="#4a55ef">
   <meta name="robots" content="noindex">
-  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/stranger.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#/">
-      <img src="assets/emblem.svg" alt="" width="36" height="36">
-      <span>Basically Strangers</span>
+  <header class="hero">
+    <a class="ghost-link" href="#/" aria-label="Leaderboards home">
+      <img class="ghost" src="assets/stranger.png" alt="" width="72" height="72">
     </a>
-    <span class="muted small">Leaderboards</span>
+    <h1 class="slogan">We’re all strangers, basically.</h1>
+    <div class="since">
+      <span>Socializing with<br>strangers since</span>
+      <span class="datebox">01.28.19</span>
+    </div>
   </header>
   <main id="app" class="container"></main>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <footer class="footer">Basically Strangers · WoW Forever · For the Horde · <a href="#/admin">Admin</a></footer>
+  <footer class="footer">Basically Strangers · WoW Forever · <a href="#/admin">Admin</a></footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="config.js"></script>
